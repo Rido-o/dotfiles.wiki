@@ -1,0 +1,12 @@
+## General
+* `echo "text" >> file` - Insert text into a file
+* `chmod +x filename` - Add executable permissions to a file
+## Pacman
+* `sudo pacman -Syu` - Update everything
+* `sudo pacman -Sy` - Update mirrorlist
+* `sudo pacman -Ss` - Search for packages
+* `sudo pacman -Fy` - Update database
+* `pacman -F filename` - Search for package containing file
+* `Sudo pacman -Qu` - See what packages can be upgraded
+## Git
+* `git reset --hard` Revert back to last commit discarding any changes since then
