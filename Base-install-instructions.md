@@ -1,33 +1,33 @@
 The barest essential commands, assuming everything works perfectly for a non uefi system with a wired connection
 
-- VM settings
+### VM settings
     - 2048 Memory size
     - 20 GB harddrive
     - Go into settings, add iso as optical drive in storage section
     - Manually add an extra cpu core
 
-- Update system clock
+### Update system clock
 ```
 timedatectl set-ntp true # (hit enter after Reached target System Time Syncronized)
 ```
 
-- Partition drive
+### Partition drive
 `fdisk /dev/sda`
 -	n, p, <enter>, <enter>, +2G
 -	n, p, <enter>, <enter>, <enter>
 -	w
 
-Format partitions
+### Format partitions
 - mkfs.ext4 /dev/sda2
 - mkswap /dev/sda1
 
-Mount partitions
+### Mount partitions
 ```
 mount /dev/sda2 /mnt
 swapon /dev/sda1
 ```
 
-Update mirror list
+### Update mirror list
 reflector --country Australia --protocol http,https --sort rate --download-timeout 20 --save /etc/pacman.d/mirrorlist
 
 # Install
