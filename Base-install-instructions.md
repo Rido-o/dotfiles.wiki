@@ -11,9 +11,9 @@ The barest essential commands, assuming everything works perfectly for a non uef
 
 ### Partition drive
 - `fdisk /dev/sda`
-- n, p, \<enter\>, \<enter\>, +2G
-- n, p, \<enter\>, \<enter\>, \<enter\>
-- w
+    - n, p, \<enter\>, \<enter\>, +2G
+    - n, p, \<enter\>, \<enter\>, \<enter\>
+    - w
 
 ### Format partitions
 - mkfs.ext4 /dev/sda2
