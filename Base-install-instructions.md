@@ -1,16 +1,18 @@
 The barest essential commands, assuming everything works perfectly for a non uefi system with a wired connection
 
-VM settings
-- # 2048 Memory size
-- # 20 GB harddrive
-- #Go into settings, add iso as optical drive in storage section
-- #Manually add an extra cpu core
+- VM settings
+    - 2048 Memory size
+    - 20 GB harddrive
+    - Go into settings, add iso as optical drive in storage section
+    - Manually add an extra cpu core
 
-Update system clock
-- timedatectl set-ntp true # (hit enter after Reached target System Time Syncronized)
+- Update system clock
+```
+timedatectl set-ntp true # (hit enter after Reached target System Time Syncronized)
+```
 
-Partition drive
-- fdisk /dev/sda
+- Partition drive
+`fdisk /dev/sda`
 -	n, p, <enter>, <enter>, +2G
 -	n, p, <enter>, <enter>, <enter>
 -	w
