@@ -16,42 +16,46 @@ The barest essential commands, assuming everything works perfectly for a non uef
     - w
 
 ### Format partitions
-- mkfs.ext4 /dev/sda2
-- mkswap /dev/sda1
+- `mkfs.ext4 /dev/sda2`
+- `mkswap /dev/sda1`
 
 ### Mount partitions
 - `mount /dev/sda2 /mnt`
 - `swapon /dev/sda1`
 
 ### Update mirror list
-reflector --country Australia --protocol http,https --sort rate --download-timeout 20 --save /etc/pacman.d/mirrorlist
+- `reflector --country Australia --protocol http,https --sort rate --download-timeout 20 --save /etc/pacman.d/mirrorlist`
 
-# Install
-pacstrap /mnt base base-devel linux linux-firmware vi wget networkmanager grub
-# Fstab
-genfstab -U /mnt >> /mnt/etc/fstab
+### Install
+- `pacstrap /mnt base base-devel linux linux-firmware vi wget networkmanager grub`
+
+### Fstab
+- `genfstab -U /mnt >> /mnt/etc/fstab`
 
 # Chroot
-arch-chroot /mnt
+- `arch-chroot /mnt`
 
 # Time zone
-ln -sf /usr/share/zoneinfo/Australia/Melbourne /etc/localtime
-hwclock --systohc
+- `ln -sf /usr/share/zoneinfo/Australia/Melbourne /etc/localtime`
+- `hwclock --systohc`
 
 # Locale
-vi /etc/locale.gen
-	uncomment en_AU.UTF-8 UTF-8
-vi /etc/locale.conf
-	LANG=en_AU.UTF-8
-locale-gen
+- `vi /etc/locale.gen`
+    - uncomment en_AU.UTF-8 UTF-8
+- `vi /etc/locale.conf`
+    - write `LANG=en_AU.UTF-8`
+- `locale-gen`
 
 # Network configuration
-vi /etc/hostname
-	Rido
-vi /etc/hosts
-	127.0.0.1	localhost
-	::1		localhost
-	127.0.1.1	Rido.localdomain Rido
+- `vi /etc/hostname`
+    - write `Rido`
+- `vi /etc/hosts`
+    - write
+```
+    127.0.0.1    localhost
+    ::1	         localhost
+    127.0.1.1    Rido.localdomain Rido
+```
 
 # Root password
 passwd
