@@ -73,7 +73,6 @@ The barest essential commands, assuming everything works perfectly for a non uef
 - `Sup3r5trong9assword`
 
 ### Enable the internet
-- `systemctl start NetworkManager.service`
 - `systemctl enable NetworkManager.service`
 
 ### Create User
