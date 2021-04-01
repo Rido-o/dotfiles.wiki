@@ -20,8 +20,8 @@ Format partitions
 - mkswap /dev/sda1
 
 Mount partitions
-`mount /dev/sda2 /mnt
-swapon /dev/sda1`
+    mount /dev/sda2 /mnt
+    swapon /dev/sda1
 
 Update mirror list
 reflector --country Australia --protocol http,https --sort rate --download-timeout 20 --save /etc/pacman.d/mirrorlist
