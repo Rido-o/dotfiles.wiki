@@ -47,6 +47,8 @@
 * [pamixer](https://github.com/cdemoulins/pamixer) - used for controlling pulseaudio with commands
 * [sd](https://github.com/chmln/sd) - replacement for sed's in place text replacement functionality
 * [fd](https://github.com/sharkdp/fd) - replacement for find
+* [ripgrep](https://github.com/BurntSushi/ripgrep) - replacement for grep
+* [reflector](https://wiki.archlinux.org/index.php/reflector) - update pacman mirror list
 
 ## Scripts
 Includes scripts sourced from elsewhere
