@@ -32,62 +32,61 @@ The barest essential commands, assuming everything works perfectly for a non uef
 ### Fstab
 - `genfstab -U /mnt >> /mnt/etc/fstab`
 
-# Chroot
+### Chroot
 - `arch-chroot /mnt`
 
-# Time zone
+### Time zone
 - `ln -sf /usr/share/zoneinfo/Australia/Melbourne /etc/localtime`
 - `hwclock --systohc`
 
-# Locale
+### Locale
 - `vi /etc/locale.gen`
     - uncomment en_AU.UTF-8 UTF-8
 - `vi /etc/locale.conf`
     - write `LANG=en_AU.UTF-8`
 - `locale-gen`
 
-# Network configuration
+### Network configuration
 - `vi /etc/hostname`
     - write `Rido`
 - `vi /etc/hosts`
     - write
-```
-    127.0.0.1    localhost
-    ::1	         localhost
-    127.0.1.1    Rido.localdomain Rido
-```
+    - `127.0.0.1    localhost`
+    - `::1	    localhost`
+    - `127.0.1.1    Rido.localdomain Rido`
 
-# Root password
-passwd
-	Sup3r5trong9assword
+### Root password
+- `passwd`
+    - Sup3r5trong9assword
 
-# Installing boot loader
-grub-install /dev/sda
-grub-mkconfig -o /boot/grub/grub.cfg
+### Installing boot loader
+- `grub-install /dev/sda`
+- `grub-mkconfig -o /boot/grub/grub.cfg`
 
-# Restart
-exit
-reboot
-choose existing os
+### Restart
+- `exit`
+- `reboot`
+- `choose existing os`
 
-# Login
-root
-Sup3r5trong9assword
+### Login
+- `root`
+- `Sup3r5trong9assword`
 
-# Enable the internet
-systemctl start NetworkManager.service
-systemctl enable NetworkManager.service
+### Enable the internet
+- `systemctl start NetworkManager.service`
+- `systemctl enable NetworkManager.service`
 
-# Create User
-useradd -m mrbones
-passwd mrbones
-	Sup3r5trong9assword
+### Create User
+- `useradd -m mrbones`
+- `passwd mrbones`
+    - Sup3r5trong9assword
 
-# Mod user
-usermod -aG wheel mrbones
-visudo
-	uncomment %wheel ALL=(ALL) NOPASSWD: ALL
-# Switch user
-su mrbones
+### Mod user
+- `usermod -aG wheel mrbones`
+- `visudo`
+    - uncomment %wheel ALL=(ALL) NOPASSWD: ALL
 
-# Now the fun can begin --------------------------------------------------------
+### Switch user
+- `su mrbones`
+
+### Now the fun can begin --------------------------------------------------------
