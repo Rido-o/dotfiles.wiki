@@ -2,10 +2,11 @@
 # Look into mirrorlist stuff
 
 # VM settings
-#	2048 Memory size
-#	20 GB harddrive
-# Go into settings, add iso as optical drive in storage section
-# Manually add an extra cpu core
+
+* #	2048 Memory size
+* #	20 GB harddrive
+* #Go into settings, add iso as optical drive in storage section
+* #Manually add an extra cpu core
 
 # Update system clock
 timedatectl set-ntp true # (hit enter after Reached target System Time Syncronized)
