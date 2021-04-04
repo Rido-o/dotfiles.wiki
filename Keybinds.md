@@ -62,7 +62,7 @@ Superkey is the windows key
 
 ## Ncmpcpp
 ### Modes
-* `F1` - Show help
+* `?` - Show help
 * `1` - Show playlist
 * `2` - Show browser
 * `3` - Show search engine
