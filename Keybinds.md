@@ -71,7 +71,7 @@ Superkey is the windows key
 * `6` - Show tag editor
 * `7` - Show outputs
 * `8` - Show music visualizer
-* `=` - Show clock
+* `+` - Show clock
 * `@` - Show server info
 * https://pkgbuild.com/~jelle/ncmpcpp/
 
