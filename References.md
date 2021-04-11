@@ -25,3 +25,4 @@
 * https://stackoverflow.com/questions/35385962/arrays-in-a-posix-compliant-shell\
 * https://serverfault.com/questions/103501/how-can-i-fully-log-all-bash-scripts-act
 * https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file/6022431
+* many anons in the /g/ desktop thread
