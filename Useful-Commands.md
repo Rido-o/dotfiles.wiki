@@ -1,6 +1,7 @@
 ## General
 * `echo "text" >> file` - Insert text into a file
 * `chmod +x filename` - Add executable permissions to a file
+* `sudo chown mrbones:mrbones -R .` - Change owner of current directory to mrbones
 ## Pacman
 * `sudo pacman -Syu` - Update everything
 * `sudo pacman -Sy` - Update mirrorlist
