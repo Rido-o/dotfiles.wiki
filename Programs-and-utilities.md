@@ -6,7 +6,7 @@
 * [st](https://st.suckless.org/) - terminal emulator
 * [dmenu](https://tools.suckless.org/dmenu/) - applicaton launcher and interface for arbitrary scripts
 * [dwmblocks](https://github.com/LukeSmithxyz/dwmblocks) - statusbar (might be wrong version of dwmblocks)
-* [slock](https://tools.suckless.org/slock/) - screen locker
+* [light-locker](https://github.com/the-cavalry/light-locker/issues) - screen locker
 * [picom](https://github.com/yshui/picom) - screen compositer
 * [git](https://git-scm.com/) - version control system
 * [networkmanager](https://wiki.archlinux.org/index.php/NetworkManager) - used for managing network connections
