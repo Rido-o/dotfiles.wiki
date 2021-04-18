@@ -1,3 +1,7 @@
+## Window Managers
+* [dwm](https://dwm.suckless.org/) - dynamic window manager
+* [fvwm](https://www.fvwm.org/) - the F? virtual window manager
+
 ## Low level
 * [neovim](https://github.com/neovim/neovim) - text editor
 * [zsh](https://wiki.archlinux.org/index.php/zsh) + plugins - terminal shell
@@ -6,6 +10,7 @@
 * [st](https://st.suckless.org/) - terminal emulator
 * [dmenu](https://tools.suckless.org/dmenu/) - applicaton launcher and interface for arbitrary scripts
 * [dwmblocks](https://github.com/LukeSmithxyz/dwmblocks) - statusbar (might be wrong version of dwmblocks)
+* [light-dm](https://wiki.archlinux.org/index.php/LightDM) - display manager
 * [light-locker](https://github.com/the-cavalry/light-locker/issues) - screen locker
 * [picom](https://github.com/yshui/picom) - screen compositer
 * [git](https://git-scm.com/) - version control system
@@ -28,6 +33,7 @@
 * [zathura](https://git.pwmt.org/pwmt/zathura) + [zathura-pdf-mupdf](https://git.pwmt.org/pwmt/zathura-pdf-mupdf) - ebook and pdf viewer
 * [mpd](https://www.musicpd.org/) + [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) + [mpc](https://www.musicpd.org/clients/mpc/) - managing and playing music
 * [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer) - audio controller
+* [stig](https://github.com/rndusr/stig) - tui interface for transmission daemon
 
 ## Cli programs
 * [xwallpaper](https://github.com/stoeckmann/xwallpaper) - used for setting the wallpaper in xorg
@@ -49,6 +55,7 @@
 * [fd](https://github.com/sharkdp/fd) - replacement for find
 * [ripgrep](https://github.com/BurntSushi/ripgrep) - replacement for grep
 * [reflector](https://wiki.archlinux.org/index.php/reflector) - update pacman mirror list
+* [transmission-cli](https://wiki.archlinux.org/index.php/transmission#Transmission_daemon_and_CLI) - torrent daemon
 
 ## Scripts
 Includes scripts sourced from elsewhere
