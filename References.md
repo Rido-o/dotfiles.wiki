@@ -27,3 +27,4 @@
 * https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file/6022431
 * many anons in the /g/ desktop thread
 * https://askubuntu.com/questions/73804/wrong-login-screen-resolution
+* http://www.fvwm.org/fvwm-ml/1882.html
