@@ -56,6 +56,7 @@
 * [ripgrep](https://github.com/BurntSushi/ripgrep) - replacement for grep
 * [reflector](https://wiki.archlinux.org/index.php/reflector) - update pacman mirror list
 * [transmission-cli](https://wiki.archlinux.org/index.php/transmission#Transmission_daemon_and_CLI) - torrent daemon
+* [pywal](https://github.com/dylanaraps/pywal) - generate a colorscheme from an image
 
 ## Scripts
 Includes scripts sourced from elsewhere
