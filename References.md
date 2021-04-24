@@ -28,3 +28,4 @@
 * many anons in the /g/ desktop thread
 * https://askubuntu.com/questions/73804/wrong-login-screen-resolution
 * http://www.fvwm.org/fvwm-ml/1882.html
+* https://superuser.com/questions/432768/how-to-restart-fvwm2-from-the-command-line
