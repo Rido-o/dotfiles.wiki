@@ -74,6 +74,7 @@ The barest essential commands, assuming everything works perfectly for a non uef
 
 ### Enable the internet
 - `systemctl enable NetworkManager.service`
+- `systemctl start NetworkManager.service`
 
 ### Create User
 - `useradd -m mrbones`
