@@ -11,3 +11,5 @@
 * `Sudo pacman -Qu` - See what packages can be upgraded
 ## Git
 * `git reset --hard` Revert back to last commit discarding any changes since then
+## Patching
+* `patch -i path/to/patch` - Patch current folder with patch file
