@@ -18,7 +18,7 @@
 * [cron](https://wiki.archlinux.org/index.php/cron) - used to automatically execute commands at set intervals
 * [xmenu](https://github.com/phillbush/xmenu) - used for creating a right click like context menu
 * [ibus](https://github.com/ibus/ibus) - used for managing input methods
-* [ibus-anthy](https://github.com/phuang/ibus-anthy) - used for adding support for japanese characters to ibus
+* [ibus-anthy](https://github.com/ibus/ibus-anthy) - used for adding support for japanese characters to ibus
 
 ## Gui programs
 * [qutebrowser](https://github.com/qutebrowser/qutebrowser) - web browser
