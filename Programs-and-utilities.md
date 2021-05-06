@@ -73,3 +73,5 @@ Can be found in -
 * /bin/scripts
 * /bin/statusbar
 * /bin/themes
+
+and other /bin subfolders
